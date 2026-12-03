@@ -1,0 +1,18 @@
+{
+  "name": "baay-desk",
+  "displayName": "Baay_Desk",
+  "version": "1.0.0",
+  "description": "Top-down pixel art virtual office for Antigravity and Antigravity IDE: watch Gemini agents code, run terminals, grab coffee, and read the newspaper.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Baay-Faal",
+    "url": "https://github.com/Baay-Faal"
+  },
+  "homepage": "https://github.com/Baay-Faal/baaydesk",
+  "repository": "https://github.com/Baay-Faal/baaydesk",
+  "suggestedPrompts": [
+    "Ouvre Baay_Desk pour voir le bureau des agents",
+    "Lance l'aperçu web de Baay_Desk pour Antigravity IDE",
+    "Vérifie les agents actifs dans Baay_Desk"
+  ]
+}
