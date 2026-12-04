@@ -16,6 +16,10 @@
   <a href="#architecture">Architecture</a>
 </p>
 
+<p align="center">
+  <img src="./assets/baay-desk-demo.gif" alt="Baay_Desk top-down pixel art virtual office demo" width="760" />
+</p>
+
 ---
 
 ## Why Baay_Desk is useful for Antigravity devs

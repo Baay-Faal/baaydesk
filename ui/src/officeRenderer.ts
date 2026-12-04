@@ -328,21 +328,21 @@ export class OfficeRenderer {
     this.px(0, H - 16, W, 16, '#272433');
 
     // Window with soft daylight on back wall
-    this.px(96, 5, 40, 18, '#1D1B26');
-    this.px(98, 7, 17, 14, '#7DD3FC');
-    this.px(117, 7, 17, 14, '#7DD3FC');
-    this.px(100, 9, 5, 4, '#BAE6FD');
-    this.px(119, 9, 5, 4, '#BAE6FD');
+    this.px(82, 5, 40, 18, '#1D1B26');
+    this.px(84, 7, 17, 14, '#7DD3FC');
+    this.px(103, 7, 17, 14, '#7DD3FC');
+    this.px(86, 9, 5, 4, '#BAE6FD');
+    this.px(105, 9, 5, 4, '#BAE6FD');
 
     // Framed poster + Wall clock
     this.px(24, 6, 16, 14, '#D97706');
     this.px(26, 8, 12, 10, '#FEF3C7');
     this.px(28, 10, 8, 3, '#F59E0B');
 
-    this.px(198, 6, 14, 14, '#E5E7EB');
-    this.px(200, 8, 10, 10, '#FFFFFF');
-    this.px(204, 10, 2, 4, '#1F2937');
-    this.px(204, 13, 4, 1, '#EF4444');
+    this.px(160, 6, 14, 14, '#E5E7EB');
+    this.px(162, 8, 10, 10, '#FFFFFF');
+    this.px(166, 10, 2, 4, '#1F2937');
+    this.px(166, 13, 4, 1, '#EF4444');
 
     // 5. Bookshelves along top wall (cols 4, 8, 12 at row 1)
     for (const bx of [4, 8, 12]) {

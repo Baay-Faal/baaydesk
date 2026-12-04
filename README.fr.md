@@ -15,6 +15,10 @@
   <a href="#à-quoi-ça-sert-pour-un-développeur-antigravity">Utilité</a>
 </p>
 
+<p align="center">
+  <img src="./assets/baay-desk-demo.gif" alt="Démo de Baay_Desk — bureau virtuel pixel art vue de dessus" width="760" />
+</p>
+
 ---
 
 ## À quoi ça sert pour un développeur Antigravity ?
