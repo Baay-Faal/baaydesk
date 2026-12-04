@@ -91,6 +91,14 @@ node scripts/install.mjs --uninstall
   - **`Démo`** : Simule des agents qui codent, prennent un café et lisent le journal même sans tâche en cours.
   - **`Journal`** : Affiche ou masque l'historique des 50 derniers événements.
 
+---
+
+## Perspectives (Roadmap)
+
+- **Support de Cursor :** Connecter les hooks de Cursor vers `scripts/state.mjs` pour animer les sessions Cursor dans le même bureau.
+- **Support de VS Code :** Ajouter une extension/webview légère ou un adaptateur de hooks compatible VS Code.
+- **Personnalisation du bureau :** Thèmes (mode nuit, loft studio), avatars personnalisables et notifications sonores optionnelles.
+
 ## Licence
 
 MIT — voir [LICENSE](./LICENSE).

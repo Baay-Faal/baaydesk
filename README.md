@@ -127,6 +127,14 @@ npm run build:ui
 npm test
 ```
 
+---
+
+## Roadmap
+
+- **Cursor support:** Bridge Cursor lifecycle hooks into `scripts/state.mjs` so Cursor sessions animate in the same office.
+- **VS Code support:** Add a lightweight VS Code Webview / agent-hook adapter alongside the Antigravity plugin.
+- **Office customization:** Selectable themes (night mode, studio loft), custom character avatars, and optional sound chimes.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
